@@ -1,0 +1,4 @@
+name: hermes-voice-providers
+version: 0.1.0
+description: StepFun and Xiaomi MiMo ASR and streaming TTS providers
+entrypoint: hermes_voice_providers:register
